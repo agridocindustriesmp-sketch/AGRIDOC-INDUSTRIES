@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Products — Agridoc Industries</title>
+    <meta name="description"
+        content="Explore crop protection and growth products: pesticides, fungicides, insecticides, weedicides, herbicides, PGRs." />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assests/css/styles.css" />
+    <style>
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 999;
+            padding-top: 60px;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: rgba(0, 0, 0, 0.9);
+            text-align: center;
+            cursor: zoom-out;
+        }
+
+        .modal-content {
+            max-width: 90%;
+            max-height: 80%;
+            transition: transform 0.3s ease;
+            border-radius: 10px;
+            transform-origin: center center;
+            will-change: transform;
+        }
+
+        .close {
+            position: absolute;
+            top: 20px;
+            right: 35px;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 1000;
+        }
+
+        .close:hover {
+            color: #ccc;
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="/">
+                <img style="height: 80px;width: 320px;" src="assests/img/AGRIDOC LOGO/5.png"
+                    alt="Agridoc Industries Logo" class="logo" />
+
+            </a>
+            <nav class="nav">
+                <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+                <ul class="nav-list">
+                    <li><a class="active" href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="solutions.html">Solutions</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="section">
+        <div class="container">
+            <h1>Products</h1>
+
+            <aside class="filters">
+                <a href="Pesticides.html" class="chip">Pesticides/insecticides</a>
+                <a href="Fungicides.html" class="chip">Fungicides</a>
+
+
+                <a href="HerbicidesWeedicides.html" class="chip">Herbicides/weedicides</a>
+                <a href="PGR.html" class="chip">PGR</a>
+            </aside>
+
+            <!-- Category Sections -->
+            <section class="category">
+                <h2>Fungicides</h2>
+                <div class="card-grid">
+                    <div class="card product-card">
+                        <img style="height: 240px; width: 240px; cursor: pointer; display: block; margin: 0 auto;"
+                            src="assests/img/FUNGICIDE/mentor.png"alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>MENTOR</h3>
+                        <h4> Azoxystrobin 11% + Tebuconazole 18.3% SC</h4>
+                        <ul class="bullets">
+                            <li>Usage :- This is a systemic fungicide. It protects and cures diseases by inhibiting
+                                fungal respiration and
+                                the formation of the cell membrane.</li>
+                            <li>Disease Control :- Powdery mildew, rust, early and late blight, sheath blight, and fruit
+                                rot.</li>
+                            <li>Suitable Crops :- Rice, wheat, tomato, chili, potato, onion, and grape.
+                            </li>
+                        </ul>
+                        <p class="small">Application: 300ml Per Acre.</p>
+                        <p class="small">Packing : 1 ltr, 500ml, 250ml, 100ml.</p>
+                    </div>
+
+                    <div class="card product-card">
+                        <img style="height: 240px; width: 240px; cursor: pointer; display: block; margin: 0 auto;"
+                            src="assests/img/FUNGICIDE/azostar.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>AZOSTAR</h3>
+                        <h4>Azoxystrobin 18.2 % + Difenoconazole 11.4 % SC</h4>
+                        <ul class="bullets">
+                            <li> Usage :– This is a dual-action fungicide. It provides
+                                protection and cure to plants by inhibiting spore
+                                germination and cell formation.</li>
+                            <li> Disease Control :– Blast, Sheath Blight, Anthracnose,
+                                Powdery and Downy Mildew, and Rust.</li>
+                            <li>Suitable Crop :-Paddy (Rice), Tomato, Chilli, Maize,
+                                Wheat, and other fruits and vegetables.</li>
+                        </ul>
+                        <p class="small">Application: 200-250ml Per Acre</p>
+                        <p class="small"> Packing : 1 Ltr, 500ml, 250ml, 100ml</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px; width: 240px; cursor: pointer; display: block; margin: 0 auto;"
+                            src="assests/img/FUNGICIDE/captain plus.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>CAPTAIN PLUS</h3>
+                        <h4>Captan 70 + Hexaconazole 5% WP</h4>
+                        <ul class="bullets">
+                            <li>Usage :– It is a mixture of contact and systemic action.
+                                It is effective for the prevention, treatment, and
+                                complete eradication of diseases.</li>
+                            <li> Disease Control :– Leaf spot, powdery mildew, blight,
+                                anthracnose, and fruit rot.</li>
+                            <li>Suitable Crops :– Chili, potato, chickpea, paddy (rice),
+                                wheat, and other fruits and vegetables.</li>
+                        </ul>
+                        <p class="small">Application: 300ml-400 Per Acre.</p>
+                        <p class="small"> Packing : 1kg, 500gm , 250gm, 100gm.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;isplay: block; margin: 0 auto;"
+                         src="assests/img/FUNGICIDE/care 50.png"
+                            alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>CARE-50</h3>
+                        <h4>Carbendazim 50% WP</h4>
+                        <ul class="bullets">
+                            <li>Usage :– It is a systemic fungicide that works by
+                                inhibiting cell division in fungi. It possesses both
+                                protective and curative properties.</li>
+                            <li> Disease Control :– Effective against Leaf Spot, Powdery
+                                Mildew, Anthracnose, and Blast diseases.</li>
+                            <li> Suitable Crops :– Used in rice, wheat, pulses,
+                                vegetables, and various fruits.</li>
+                        </ul>
+                        <p class="small">Application: 80-120gm Per Acre.</p>
+                        <p class="small"> Packing : 1kg, 500gm, 250gm, 100gm.</p>
+                    </div>
+                </div>
+                <div class="card-grid">
+
+
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;isplay: block; margin: 0 auto;"
+                            src="assests/img/FUNGICIDE/wellsaaf.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>WELLSAAF</h3>
+                        <h4> Carbendazim 12% + Mancozeb 63% WP</h4>
+                        <ul class="bullets">
+                            <li> Usage :– It is a powerful combination of systemic and
+                                contact action. It works for both prevention and
+                                treatment of diseases, providing broad protection.</li>
+                            <li> Disease Control :– Early and late blight, leaf spot, rust,
+                                and anthracnose.</li>
+                            <li>Suitable Crops :– Potato, tomato, wheat, rice,
+                                groundnut, and many horticultural crops.</li>
+                        </ul>
+                        <p class="small">Application: 300-400gm Per Acre.</p>
+                        <p class="small"> Packing : 1kg, 500gm, 250gm,100gm.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;isplay: block; margin: 0 auto;"
+                         src="assests/img/FUNGICIDE/vito.png"
+                            alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>VITO</h3>
+                        <h4> Hexaconazol 75% WP</h4>
+                        <ul class="bullets">
+                            <li> Usage :– It is a systemic fungicide that protects against
+                                and cures diseases by inhibiting the formation of fungal
+                                cell membranes.</li>
+                            <li>Disease Control :– Powdery mildew, sheath blight, leaf
+                                spot, and rust.</li>
+                            <li> Suitable Crops :– Useful in paddy (rice), chili, mango,
+                                grapes, and various types of vegetables.</li>
+                        </ul>
+                        <p class="small">Application:200–450 ml per acre, mixed in 200–250 liters of water.</p>
+                        <p class="small">Packing : 1litre, 500ml, 250ml, 100ml.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;isplay: block; margin: 0 auto;"
+                            src="assests/img/FUNGICIDE/manco 45.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>MANCO-45</h3>
+                        <h4>Mancozeb 75% WP</h4>
+                        <ul class="bullets">
+                            <li> Usage :– This is a multi-site contact fungicide. It
+                                effectively prevents diseases by inactivating fungal
+                                spores. It is also useful in resistance management.</li>
+                            <li>Disease Control :– For the control of early/late blight,
+                                downy mildew, leaf spot, and rust diseases.</li>
+                            <li>Suitable Crops :– Potatoes, tomatoes, grapes,
+                                groundnut (peanut), and many other crops.</li>
+                        </ul>
+                        <p class="small">Application: 200-250 gm Per 100 Litre Of Water.</p>
+                        <p class="small">Packing : 1kg, 500gm , 250gm, 100gm.</p>
+                    </div>
+
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;isplay: block; margin: 0 auto;"
+                            src="assests/img/FUNGICIDE/pro stop.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>PRO STOP</h3>
+                        <h4>Propiconazol 25% EC</h4>
+                        <ul class="bullets">
+                            <li> Usage :– It is a systemic fungicide that disrupts the
+                                formation of the fungal cell membrane. It has both
+                                curative and eradicative properties.</li>
+                            <li> Disease control :– Effective against rust, sheath blight,
+                                Karnal bunt, and leaf spot diseases.</li>
+                            <li>Suitable crops :– Used in wheat, rice, groundnut, tea,
+                                and soybean.</li>
+                        </ul>
+                        <p class="small">Application: 200ml Per Acre.</p>
+                        <p class="small"> Packing : 1 Ltr, 500ml, 250ml, 100ml.</p>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <div class="card-grid">
+
+                <div class="card product-card">
+                    <img style="height: 240px;width: 240px; cursor: pointer;isplay: block; margin: 0 auto;"
+                     src="assests/img/FUNGICIDE/fighter 80.png"
+                        alt="Product name" onclick="openModal(this.src)" />
+
+                    <h3>FIGTHER 80</h3>
+                    <h4>Sulphur 80% WDG</h4>
+                    <ul class="bullets">
+                        <li> Usage :– It is a contact fungicide and miticide. It also
+                            provides sulfur as a nutrient to plants.</li>
+                        <li> Disease Control :– Controls powdery mildew and scab
+                            diseases as well as mites.</li>
+                        <li> Suitable Crops :– Used in grapes, mango, peas, pulses,
+                            and various vegetables.</li>
+                    </ul>
+                    <p class="small">Application: 750gm-1000gm mix with 200Ltr water Per Acre.</p>
+                    <p class="small"> Packing : 1kg, 3kg, 5kg, 10kg.</p>
+                </div>
+
+
+
+                <div class="card product-card">
+                    <img style="height: 240px;width: 240px; cursor: pointer;isplay: block; margin: 0 auto;"
+                     src="assests/img/FUNGICIDE/triclo.png"
+                        alt="Product name" onclick="openModal(this.src)" />
+
+                    <h3>TRICLO</h3>
+                    <h4> Tricyclozole 75% WP</h4>
+                    <ul class="bullets">
+                        <li> Usage :– This is a systemic fungicide that works by
+                            inhibiting the production of melanin in fungi, thereby
+                            stopping the spread of the disease.</li>
+                        <li>Disease Control :– It is specifically used for the control
+                            of rice blast disease (leaf blast and neck blast).</li>
+                        <li>Suitable Crops :– Its use is mainly limited to the rice
+                            crop.</li>
+                    </ul>
+                    <p class="small">Application: 120-160gm Per Acre.</p>
+                    <p class="small">120gm.</p>
+                </div>
+
+                <div class="card product-card">
+                    <img style="height: 240px;width: 240px; cursor: pointer;isplay: block; margin: 0 auto;"
+                     src="assests/img/FUNGICIDE/warrior.png"
+                        alt="Product name" onclick="openModal(this.src)" />
+
+                    <h3>WARRIOR</h3>
+                    <h4> Tebuconazole 10% + Sulphur 65% WG</h4>
+                    <ul class="bullets">
+                        <li> Usage :– It is a combination of systemic and contact
+                            action. It helps in both prevention and treatment of
+                            diseases as well as in the control of mites.</li>
+                        <li> Disease Control :– For the control of powdery mildew,
+                            leaf spot, and rust diseases.</li>
+                        <li> Suitable Crops :– Useful in chili, soybean, groundnut,
+                            and other vegetables and pulses.</li>
+                    </ul>
+                    <p class="small">Application: 500gm Per Acre.</p>
+                    <p class="small"> Packing : 1kg, 500gm , 250gm, 100gm.</p>
+
+
+
+                </div>
+            </div>
+            <!-- Modal -->
+            <div id="imgModal" class="modal" onclick="closeModal(event)">
+                <span class="close">&times;</span>
+                <img class="modal-content" id="modalImage" />
+            </div>
+
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-bottom">
+            <p>© <span id="year"></span> Agridoc Industries. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="assests/js/main.js"></script>
+    <script>
+        let scale = 1;
+
+        function openModal(src) {
+            const modal = document.getElementById('imgModal');
+            const img = document.getElementById('modalImage');
+            scale = 1;
+            img.src = src;
+            img.style.transform = `scale(${scale})`;
+            modal.style.display = 'block';
+        }
+
+        function closeModal(event) {
+            // Only close if clicked outside image
+            if (event.target.id === 'imgModal' || event.target.classList.contains('close')) {
+                document.getElementById('imgModal').style.display = 'none';
+            }
+        }
+
+        // Zoom with mouse scroll
+        document.getElementById('modalImage').addEventListener('wheel', function (e) {
+            e.preventDefault();
+            const zoomSpeed = 0.1;
+            if (e.deltaY < 0) {
+                scale += zoomSpeed;
+            } else {
+                scale = Math.max(1, scale - zoomSpeed);
+            }
+            this.style.transform = `scale(${scale})`;
+        });
+
+        // Reset zoom on modal close
+        document.getElementById('imgModal').addEventListener('click', function () {
+            scale = 1;
+            document.getElementById('modalImage').style.transform = `scale(${scale})`;
+        });
+    </script>
+
+
+</body>
+
+</html>

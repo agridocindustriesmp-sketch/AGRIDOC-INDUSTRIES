@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Products — Agridoc Industries</title>
+    <meta name="description"
+        content="Explore crop protection and growth products: pesticides, fungicides, insecticides, weedicides, herbicides, PGRs." />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assests/css/styles.css" />
+    <style>
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 999;
+            padding-top: 60px;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: rgba(0, 0, 0, 0.9);
+            text-align: center;
+            cursor: zoom-out;
+        }
+
+        .modal-content {
+            max-width: 90%;
+            max-height: 80%;
+            transition: transform 0.3s ease;
+            border-radius: 10px;
+            transform-origin: center center;
+            will-change: transform;
+        }
+
+        .close {
+            position: absolute;
+            top: 20px;
+            right: 35px;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 1000;
+        }
+
+        .close:hover {
+            color: #ccc;
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="/">
+                <img style="height: 80px;width: 320px;" src="assests/img/AGRIDOC LOGO/5.png"
+                    alt="Agridoc Industries Logo" class="logo" />
+
+            </a>
+            <nav class="nav">
+                <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+                <ul class="nav-list">
+                    <li><a class="active" href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="solutions.html">Solutions</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="section">
+        <div class="container">
+            <h1>Products</h1>
+
+            <aside class="filters">
+                <a href="Pesticides.html" class="chip">Pesticides/insecticides</a>
+                <a href="Fungicides.html" class="chip">Fungicides</a>
+
+
+                <a href="HerbicidesWeedicides.html" class="chip">Herbicides/weedicides</a>
+                <a href="PGR.html" class="chip">PGR</a>
+            </aside>
+
+            <!-- Category Sections -->
+            <section class="category">
+                <h2>Herbicides</h2>
+                <div class="card-grid">
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/HERBICIDE & WEEDICIDES/weeddoc.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3> WEEDDOC</h3>
+                        <h4> 2-4D Amine salt 58% SL</h4>
+                        <ul class="bullets">
+                            <li>  Usage :– This is a selective systemic herbicide that is
+ absorbed by the leaves and roots of broad-leaved weeds,
+ causing abnormal growth and ultimately their death.</li>
+                            <li>Weed Control :– It is used for the control of various types of
+ broad-leaved weeds (such as Bathua, Hirankhur, Kanwalak,
+ Motha, etc.).</li>
+                            <li>Suitable Crops :– Useful in wheat, maize, sorghum, potato,
+ sugarcane, aquatic weeds, and non-crop areas.</li>
+                        </ul>
+                        <p class="small">Application: 1.2-1.5 Litre Per Acre.</p>
+                        <p class="small"> Packing : 1 Ltr, 400ml.</p>
+                    </div>
+
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/HERBICIDE & WEEDICIDES/azrael.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>AZRAEL</h3>
+                        <h4>Atrazine 50% WP</h4>
+                        <ul class="bullets">
+                            <li> Usage :– It is a selective herbicide that kills weeds by
+ inhibiting the process of photosynthesis in them.</li>
+                            <li>Disease control :– Effective in controlling grasses and broad
+leaved weeds (such as Phalaris, Trianthema, Amaranthus,
+ wild oats, etc.).</li>
+                            <li> Suitable crops :– It is used in maize, sugarcane, sorghum,
+ and non-crop areas</li>
+                        </ul>
+                        <p class="small"> Application:400-800gm Per Acre.</p>
+                        <p class="small"> Packing : 1 Kg, 500gm,  250gm.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/HERBICIDE & WEEDICIDES/occean.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>OCEAN</h3>
+                        <h4> Bispyribac Sodium 10% SC</h4>
+                        <ul class="bullets">
+                            <li> Usage :– It is a selective, systemic herbicide that kills
+ weeds by inhibiting amino acid synthesis in them.</li>
+                            <li> Weed Control :– Effective for controlling grasses,
+ sedges (Cyperus), and broad‑leaved weeds in rice
+ crops.</li>
+                            <li> Suitable Crops :– Used only in rice crops (whether
+ direct‑seeded, transplanted, or in nursery).</li>
+                        </ul>
+                        <p class="small">Application: 80-120 ml per acre.</p>
+                        <p class="small">Packing:  500 ml, 250 ml, 100 ml. </p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/HERBICIDE & WEEDICIDES/cobra.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>COBRA</h3>
+                        <h4>Clodinofop Propargyl 15% WP</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is a selective post-emergence herbicide
+ that inhibits lipid synthesis in grassy weeds, thereby
+ stopping their growth.</li>
+                            <li> Disease (Weed) Control :– It is effective in controlling
+ grassy weeds such as Phalaris minor (canary grass) and
+ wild oats in wheat.</li>
+                            <li>Suitable Crops :– Mainly used in wheat.</li>
+                        </ul>
+                        <p class="small">Application: 160 grams per acre.</p>
+                        <p class="small">Packing : 1 Kg.</p>
+                    </div>
+                </div>
+
+                <div class="card-grid">
+
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/HERBICIDE & WEEDICIDES/take down 41.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>TAKEDOWN 41</h3>
+                        <h4>Glyphosate 41% SL</h4>
+                        <ul class="bullets">
+                            <li> Use :– It is a non-selective, systemic herbicide that is
+ absorbed through the leaves of all types of weeds and
+ inhibits their physiological processes, causing the weeds to
+ die.</li>
+                            <li> Disease Control :– Effective in controlling all types of
+ annual, perennial, grassy, and broadleaf weeds.</li>
+                            <li>Suitable Crops :– Used in non-crop areas (such as field
+ cleaning, orchards, roadside areas, etc.).</li>
+                        </ul>
+                        <p class="small">Application:  100-150 ml Per 15  Liter Of Water.</p>
+                        <p class="small">Packing : 20Ltr, 5Ltr,  1Ltr, 500ml.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/HERBICIDE & WEEDICIDES/take down 71.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>TAKEDOWN 71</h3>
+                        <h4>Glyphosate 71% SG or SL</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is also a non-selective, systemic herbicide
+ that completely destroys all types of weeds.</li>
+                            <li> Disease Control :– Very effective in controlling grasses
+ and broadleaf weeds.</li>
+                            <li>Suitable Crops :– Used only in non-crop areas or in a
+ limited number of tea crops.</li>
+                        </ul>
+                        <p class="small">Application: 100 gm Per Acre.</p>
+                        <p class="small"> Packing : 1 Kg, 100 Gm.</p>
+                    </div>
+                      <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/HERBICIDE & WEEDICIDES/matter 70.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>MATTER 70</h3>
+                        <h4>Metribuzin 70% WP</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is a selective herbicide that inhibits
+ photosynthesis in weeds, leading to their death.</li>
+                            <li>Weed Control :– Useful for controlling both narrow
+and broad-leaved weeds (such as Phalaris, Trianthema,
+ wild oats, etc.).</li>
+                            <li>Suitable Crops :– Used in wheat, soybean, potato,
+ tomato, and sugarcane.</li>
+                        </ul>
+                        <p class="small">Application: 300gm Per Acre.</p>
+                        <p class="small"> Packing :1kg, 500gm , 250gm.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/HERBICIDE & WEEDICIDES/mysterio.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>MYSTERIO</h3>
+                        <h4>Metsulphuron Methyl 20% WP</h4>
+                        <ul class="bullets">
+                            <li> Usage :– This is a systemic, selective herbicide that stops cell
+ division in weeds and thereby inhibits their growth.
+                            </li>
+                            <li> Weed Control :– It is useful in controlling broad-leaved
+ weeds (such as Chenopodium [Bathua], Nigella [Krishnatil],
+ Onion weed, Melilotus, Trianthema, Solanum, etc.).</li>
+                            <li> Suitable Crops :– It is used in crops like wheat, rice,
+ sugarcane, etc.</li>
+                        </ul>
+                        <p class="small">Application: 8gm Per Acre.</p>
+                        <p class="small"> Packing : 10gm.</p>
+                    </div>                    
+                </div>
+                <div class="card-grid">
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/HERBICIDE & WEEDICIDES/clear 24.png" Product name" onclick="openModal(this.src)" />
+
+                        <h3>CLEAR 24</h3>
+                        <h4>Paraquate Dichloride 24% SL</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is a non-selective, contact herbicide that kills
+ plants instantly by damaging their cell membranes.</li>
+                            <li> Weed Control :– It is useful in controlling all types of grasses
+ and broadleaf weeds.</li>
+                            <li>Suitable Crops :– It is used in crops such as grapes, tea,
+ rubber, coffee, cotton, wheat, maize, apples, and various
+ fruits and vegetables.</li>
+                        </ul>
+                        <p class="small">Application: 500ml Per Acre.</p>
+                        <p class="small"> Packing :20Ltr, 5Ltr, 1Ltr,  500ml.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/HERBICIDE & WEEDICIDES/doller 32.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>DOLLER-32</h3>
+                        <h4>Pendimethalin 30 + Imazethapyr 2% EC</h4>
+                        <ul class="bullets">
+                            <li> Usage :– This is a selective, pre-emergence herbicide
+ that prevents weeds from germinating immediately
+ after sowing. It controls both broadleaf and narrow
+leaf weeds.</li>
+                            <li>Weed Control :– Useful for the control of annual
+ grasses, sedges, and broadleaf weeds in soybean.</li>
+                            <li> Suitable Crops :– Used especially in soybean.</li>
+                        </ul>
+                        <p class="small">Application: 1-1.2 Litre Per Acr.</p>
+                        <p class="small"> Packing :  1 Ltr, 500ml,  250ml.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/HERBICIDE & WEEDICIDES/pet 50.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>PET-50</h3>
+                        <h4>Pretilachlor 50% EC</h4>
+                        <ul class="bullets">
+                            <li> Usage :– This is a selective, pre-emergence systemic
+ herbicide, which kills weeds by inhibiting cell division in
+ them..</li>
+                            <li> Weed Control :– It is useful in controlling swank grass,
+ weedy rice, nut sedge, purple nut sedge, barnyard
+ grass, red sprangletop, torpedo grass, etc. in paddy.</li>
+                            <li> Suitable Crops :– It is used only in transplanted rice.</li>
+                        </ul>
+                        <p class="small">Application: 500ml Per Acre.</p>
+                        <p class="small">Packing : 5Ltr, 1Ltr, 500 ml, 250ml.</p>
+                    </div>
+                   
+                </div>
+            </section>
+
+        </div>
+        <!-- Modal -->
+        <div id="imgModal" class="modal" onclick="closeModal(event)">
+            <span class="close">&times;</span>
+            <img class="modal-content" id="modalImage" />
+        </div>
+
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-bottom">
+            <p>© <span id="year"></span> Agridoc Industries. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="assests/js/main.js"></script>
+    <script>
+        let scale = 1;
+
+        function openModal(src) {
+            const modal = document.getElementById('imgModal');
+            const img = document.getElementById('modalImage');
+            scale = 1;
+            img.src = src;
+            img.style.transform = `scale(${scale})`;
+            modal.style.display = 'block';
+        }
+
+        function closeModal(event) {
+            // Only close if clicked outside image
+            if (event.target.id === 'imgModal' || event.target.classList.contains('close')) {
+                document.getElementById('imgModal').style.display = 'none';
+            }
+        }
+
+        // Zoom with mouse scroll
+        document.getElementById('modalImage').addEventListener('wheel', function (e) {
+            e.preventDefault();
+            const zoomSpeed = 0.1;
+            if (e.deltaY < 0) {
+                scale += zoomSpeed;
+            } else {
+                scale = Math.max(1, scale - zoomSpeed);
+            }
+            this.style.transform = `scale(${scale})`;
+        });
+
+        // Reset zoom on modal close
+        document.getElementById('imgModal').addEventListener('click', function () {
+            scale = 1;
+            document.getElementById('modalImage').style.transform = `scale(${scale})`;
+        });
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Product Detail — Agridoc Industries</title>
+  <meta name="description" content="Detailed product information: description, benefits, application, safety, pack sizes, resources." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assests/css/styles.css" />
+</head>
+<body>
+
+    <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img style="height: 80px;width: 320px;" src="assests/img/AGRIDOC LOGO/5.png" alt="Agridoc Industries Logo" class="logo" />
+        
+      </a>
+      <nav class="nav">
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+        <ul class="nav-list">
+          <li><a class="active" href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="solutions.html">Solutions</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container narrow">
+      <article class="product-detail">
+        <header class="product-hero">
+          <img src="assests/img/logo.png" alt="Product" class="product-image" />
+          <div>
+            <h1 id="product-name">Product Name</h1>
+            <p id="product-summary" class="muted">Short product summary.</p>
+            <div class="chips">
+              <span class="chip">Category</span>
+              <span class="chip">Crop</span>
+            </div>
+          </div>
+        </header>
+
+        <section>
+          <h2>Description</h2>
+          <p id="product-description">
+            Detailed description will appear here. Replace with actual product details.
+          </p>
+        </section>
+
+        <section>
+          <h2>Benefits</h2>
+          <ul id="product-benefits" class="bullets">
+            <li>Benefit one</li>
+            <li>Benefit two</li>
+            <li>Benefit three</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Application</h2>
+          <ul class="bullets">
+            <li id="product-application">Dosage and timing per crop label.</li>
+            <li>Compatibility and mixing order guidance.</li>
+            <li>Re-entry intervals and pre-harvest intervals.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Safety &amp; Environmental Guidance</h2>
+          <ul class="bullets">
+            <li>Wear appropriate PPE.</li>
+            <li>Avoid drift; maintain buffer zones.</li>
+            <li>Follow disposal instructions and local regulations.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Pack Sizes</h2>
+          <p id="product-packs">200 ml, 500 ml, 1 L (replace as needed)</p>
+        </section>
+
+        <section>
+          <h2>Resources</h2>
+          <ul class="links" id="product-resources">
+            <li><a href="#">Download Label (PDF)</a></li>
+            <li><a href="#">MSDS (PDF)</a></li>
+          </ul>
+        </section>
+
+        <aside class="cta-box">
+          <h3>Ask an Agronomist</h3>
+          <p>Have a question about this product? We can help.</p>
+          <a class="btn btn-primary" href="contact.html">Contact Us</a>
+        </aside>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Agridoc Industries. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assests/js/main.js"></script>
+  <script>
+    // Simple demo: read query params to populate fields (replace with CMS as needed)
+    const params = new URLSearchParams(location.search);
+    const slug = params.get('slug');
+
+    const demoData = {
+      'example-pesticide': {
+        name: 'AgriShield 250',
+        summary: 'Broad-spectrum pest control for major crops.',
+        desc: 'AgriShield 250 provides rapid knockdown and extended protection across a wide range of pests.',
+        packs: '250 ml, 500 ml, 1 L',
+        benefits: ['Fast knockdown', 'Extended protection', 'Crop-safe formulation'],
+      },
+      'example-fungicide': {
+        name: 'FungiGuard X',
+        summary: 'Prevents and controls common fungal diseases.',
+        desc: 'FungiGuard X offers preventive and curative activity with excellent rainfastness.',
+        packs: '100 g, 250 g, 1 kg',
+        benefits: ['Broad disease spectrum', 'Rainfast', 'Resistance management fit'],
+      }
+    };
+
+    if (slug && demoData[slug]) {
+      const d = demoData[slug];
+      document.getElementById('product-name').textContent = d.name;
+      document.getElementById('product-summary').textContent = d.summary;
+      document.getElementById('product-description').textContent = d.desc;
+      document.getElementById('product-packs').textContent = d.packs;
+      const ul = document.getElementById('product-benefits');
+      ul.innerHTML = d.benefits.map(b => `<li>${b}</li>`).join('');
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Products — Agridoc Industries</title>
+    <meta name="description"
+        content="Explore crop protection and growth products: pesticides, fungicides, insecticides, weedicides, herbicides, PGRs." />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assests/css/styles.css" />
+    <style>
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 999;
+            padding-top: 60px;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: rgba(0, 0, 0, 0.9);
+            text-align: center;
+            cursor: zoom-out;
+        }
+
+        .modal-content {
+            max-width: 90%;
+            max-height: 80%;
+            transition: transform 0.3s ease;
+            border-radius: 10px;
+            transform-origin: center center;
+            will-change: transform;
+        }
+
+        .close {
+            position: absolute;
+            top: 20px;
+            right: 35px;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 1000;
+        }
+
+        .close:hover {
+            color: #ccc;
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="/">
+                <img style="height: 80px;width: 320px;" src="assests/img/AGRIDOC LOGO/5.png"
+                    alt="Agridoc Industries Logo" class="logo" />
+
+            </a>
+            <nav class="nav">
+                <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+                <ul class="nav-list">
+                    <li><a class="active" href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="solutions.html">Solutions</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="section">
+        <div class="container">
+            <h1>Products</h1>
+
+            <aside class="filters">
+                <a href="Pesticides.html" class="chip">Pesticides/insecticides</a>
+                <a href="Fungicides.html" class="chip">Fungicides</a>
+
+
+                <a href="HerbicidesWeedicides.html" class="chip">Herbicides/weedicides</a>
+                <a href="PGR.html" class="chip">PGR</a>
+            </aside>
+
+            <!-- Category Sections -->
+            <section class="category">
+                <h2>Pesticides/insecticides</h2>
+                <div class="card-grid">
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/kohinoor.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>KOHINOOR</h3>
+                        <h4>Acephate 75% SP</h4>
+                        <ul class="bullets">
+                            <li>Usage :– It is a multipurpose organophosphate insecticide
+                                with contact and systemic action, which dissolves in plants
+                                and kills pests.</li>
+                            <li>Disease control :– Effective against sucking and chewing
+                                pests such as aphids, jassids, thrips, whiteflies, stem borers,
+                                leaf folders, bollworms, etc.</li>
+                            <li>Suitable crops :– Cotton, paddy (rice), sugarcane, chili,
+                                vegetables, fruits, cereals, tobacco, etc.</li>
+                        </ul>
+                        <p class="small">Application: 1.5gm-2gm Per 1 Liter.</p>
+                        <p class="small"> Packing : 1 Kg, 500gm, 250 gm.</p>
+                    </div>
+
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/badhshah.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>BADSHAH</h3>
+                        <h4> Acetamipride 20% S.P</h4>
+                        <ul class="bullets">
+                            <li>Usage :– It is a systemic insecticide, which affects the
+                                nervous system of insects and kills them.</li>
+                            <li> Disease control :– Effective against sucking pests such as
+                                aphids, green leafhoppers, whiteflies, thrips, jassids, etc.</li>
+                            Suitable crops :– Cotton, chili, okra, coriander, mung bean,
+                            mustard, lemon, tea, urad, brinjal (eggplant), potato, etc.
+                        </ul>
+                        <p class="small">Application: 100 gm Per 15 Ltr Of Water.</p>
+                        <p class="small"> Packing : 500gm, 250gm, 100gm.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/action.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>ACTION</h3>
+                        <h4>Bifenthrin 10% EC</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is an insecticide of the pyrethroid group,
+                                which controls insects through contact and stomach
+                                action.</li>
+                            <li>Disease control :– Whitefly, stem borer, bollworm, leaf
+                                folder, termite, green leafhopper, thrips, etc.</li>
+                            <li>Suitable crops :– Paddy, cotton, sugarcane, , fruit
+                                crops, vegetables.</li>
+                        </ul>
+                        <p class="small">Application: 200ml Per Acre.</p>
+                        <p class="small">Packing: 1 Ltr, 500ml, 250ml, 100ml. </p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/furodon.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>FURODON</h3>
+                        <h4>Carbofuran 3% CG</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is a systemic carbamate insecticide and
+                                nematicide that kills soil and foliage pests.</li>
+                            <li>Disease control :– Stem borer, leaf folder, gall midge,
+                                nematodes, grubs, aphids, whitefly, jassids, etc.</li>
+                            <li>Suitable crops :– Cotton, chili, cabbage, sugarcane,
+                                okra, brinjal (eggplant), citrus, potato, etc.</li>
+                        </ul>
+                        <p class="small">Application: 200gm Per Acre.</p>
+                        <p class="small">Packing : 5kg ,1kg</p>
+                    </div>
+                </div>
+
+                <div class="card-grid">
+
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/agridon.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>AGRIDON 4G</h3>
+                        <h4>Cartap Hydrochloride 4% GR</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is a granular-form insecticide with systemic,
+                                contact, and stomach poison action, which disrupts the
+                                nervous system of insects.</li>
+                            <li>Disease control :– Effective against stem borer, leaf folder,
+                                whorl maggot, and both chewing and sucking pests.</li>
+                            <li>Suitable crops :– Paddy (rice), onion, garlic, sugarcane, etc.</li>
+                        </ul>
+                        <p class="small">Application: 5-15 kg per hectare.</p>
+                        <p class="small">Packing : 5 Kg, 1 Kg.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/knockout gr.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>KNOCKOUT GR</h3>
+                        <h4>Chlorantraniliprole 0.4% GR</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is a systemic insecticide that affects the
+                                muscles of insects and paralyzes them.</li>
+                            <li> Pest Control :– Stem borer, leaf folder, top borer, early
+                                shoot borer, etc..</li>
+                            <li>Suitable Crops :– Paddy, sugarcane.</li>
+                        </ul>
+                        <p class="small">Application: 4 Kg - 8 Kg/ Acre.</p>
+                        <p class="small"> Packing : 4kg.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/knockout.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>KNOCKOUT</h3>
+                        <h4>Chlorantraniliprole 18.5% SC (TDCA)</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is a modern systemic insecticide,
+                                effective against lepidopteran pests and larvae.</li>
+                            <li>Pest Control :– Stem borer, fruit borer, caterpillars,
+                                bollworm, diamondback moth, tobacco caterpillar, etc..</li>
+                            <li>Suitable Crops :– Cotton, rice, tomato, chili, pigeon pea
+                                (arhar), soybean, chickpea, groundnut, sugarcane, etc.</li>
+                        </ul>
+                        <p class="small">Application: 200-250ml Per Acre.</p>
+                        <p class="small"> Packing : 150ml, 60ml, 30ml.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/double power.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>DOUBLE POWER</h3>
+                        <h4>Chlorantraniliprole 8.8% + Thiamethoxam 17.5% SC</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is a dual-action systemic insecticide that
+                                affects the nerves and muscles of insects.
+                            </li>
+                            <li>Pest Control :– Effective against leaf miner, whitefly,
+                                fruit borer, stem borer, leaf folder, green leafhopper,
+                                etc..</li>
+                            <li> Suitable Crops :– Tomato, rice, cotton, vegetables, etc.</li>
+                        </ul>
+                        <p class="small">Application: 80-100ml Per Acre.e.</p>
+                        <p class="small"> Packing : 1 ltr, 500ml, 250ml, 100m.</p>
+                    </div>
+                </div>
+                <div class="card-grid">
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/panther gr.png" Product name" onclick="openModal(this.src)" />
+
+                        <h3>PANTHER GR</h3>
+                        <h4>Chloropyriphos 10% GR</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is a non-systemic insecticide with
+                                contact, stomach, and fumigant action, which affects
+                                the nervous system.</li>
+                            <li>Pest control :– Stem borer, leaf folder, gall midge,
+                                termite, grub, fly, moth, snail, etc.</li>
+                            <li> Suitable crops :– Paddy, sugarcane, chickpea, cotton,
+                                groundnut, vegetables, etc.</li>
+                        </ul>
+                        <p class="small">Application: 5 to 7 kg per Acre.</p>
+                        <p class="small"> Packing : 5 Kg, 1 Kg.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/combat 50.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>COMBAT 50</h3>
+                        <h4>Chloropyriphos 50% EC</h4>
+                        <ul class="bullets">
+                            <li> Usage :– It controls insects immediately through
+                                contact, stomach, and respiratory action.</li>
+                            <li> contact, stomach, and respiratory action.
+                                Pest Control :– Stem borers, leaf folders, pink
+                                bollworms, termites, grubs, flies, moths, snails, etc.</li>
+                            <li> Suitable Crops :– Paddy (rice), groundnut, cotton,
+                                wheat, vegetables, etc.</li>
+                        </ul>
+                        <p class="small">Application: 1.5-2.0ml Per Acre.</p>
+                        <p class="small"> Packing : 5 Ltr, 1 ltr, 500ml, 250ml.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/flcon 20.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>FALCON 20</h3>
+                        <h4>Chlorpyriphos 20% EC</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is a contact-action insecticide, which kills
+                                insects directly.</li>
+                            <li>Pest Control :– Aphids, jassids, thrips, whitefly, mites,
+                                borers, leaf miner, armyworm, cutworm, etc..</li>
+                            <li>Suitable Crops :– Cotton, tea, vegetables, fruit trees,
+                                pulses, oilseeds, etc.</li>
+                        </ul>
+                        <p class="small">Application: 750ml -1500ml Per Acre..</p>
+                        <p class="small">Packing : 5 Ltr, 1 Ltr, 500m.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/combat super.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>COMBAT SUPER</h3>
+                        <h4>Chlorpyriphos 50% + Cypermethrin 5% EC</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is a dual-action insecticide that affects
+                                through contact, ingestion, and the nervous system.</li>
+                            <li>Pest Control :– Effective against sucking pests,
+                                bollworms, aphids, jassids, fruit and stem borers, etc.</li>
+                            <li>Suitable Crops :– Cotton, rice, brinjal, cabbage,
+                                vegetables, horticultural crops, etc.</li>
+                        </ul>
+                        <p class="small">Application: 200ml-400ml. Per Acre.</p>
+                        <p class="small">Packing : 5Ltr, 1Ltr, 500ml, 250ml, 100ml.</p>
+                    </div>
+                </div>
+                <div class="card-grid">
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/killer 25.png" Product name" onclick="openModal(this.src)" />
+
+                        <h3>KILLER 25</h3>
+                        <h4>Cypermethrin 25% EC</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is a pyrethroid group contact-action
+                                insecticide, which affects the nervous system and kills
+                                insects.</li>
+                            <li>Pest control :– Aphids, mites, beetles, stink bugs, leaf
+                                miners, fruit borers, etc.</li>
+                            <li>Suitable crops :– Apple, grapes, strawberry, potato,
+                                Brussels sprouts, ornamental crops, vegetables, etc.</li>
+                        </ul>
+                        <p class="small">Application: 220-300ml. Per Acre.</p>
+                        <p class="small"> Packing : 1Ltr, 500ml, 250ml.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/faster.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>FASTER</h3>
+                        <h4>Dimethoate 30% EC</h4>
+                        <ul class="bullets">
+                            <li>Usage :– It is a systemic and contact insecticide, which
+                                provides immediate control of sucking and chewing pests
+                                by affecting their nervous system.</li>
+                            <li>Pest Control :– It is used for controlling aphids, jassids,
+                                thrips, whiteflies, mealybugs, stem borers, and caterpillars.</li>
+                            <li>Suitable Crops :– It is suitable for various crops such as
+                                cotton, maize, mustard, chili, tomato, mango, brinjal
+                                (eggplant), apple, and cabbage.</li>
+                        </ul>
+                        <p class="small">Application: 2 ml per liter of water.</p>
+                        <p class="small"> Packing : 1ltr, 500ml, 250ml, 100ml.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/wellkill.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>WELLKILL</h3>
+                        <h4>Emamectin Benzoate 1.9% EC</h4>
+                        <ul class="bullets">
+                            <li>Usage :– It is a powerful insecticide that works through contact and
+                                translaminar (across-the-leaf) action.</li>
+                            <li>Pest Control :– It is mainly used for controlling caterpillars, leaf
+                                eating larvae, thrips, and mites. It is also highly effective against
+                                cotton bollworm and tobacco caterpillar in soybean.</li>
+                            <li>Suitable Crops :– It is suitable for various crops such as cotton,
+                                tomato, chili, rice, soybean, and cruciferous vegetables (mustard
+                                family).</li>
+                        </ul>
+                        <p class="small">Application: 220-250 ml. Per Acre.</p>
+                        <p class="small">Packing : 1Ltr, 500ml, 250ml, 100ml.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/wellmax.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>WELLMAX</h3>
+                        <h4>Emamectin Benzoate 5% SG</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is a water-soluble granular insecticide that
+                                acts through stomach and contact action on insects.</li>
+                            <li>Pest Control :– It is effective in controlling various types of
+                                caterpillars and insect larvae.</li>
+                            <li>Suitable Crops :– It is sprayed on crops like cotton, chili, and
+                                vegetables to protect them from pest attacks..</li>
+                        </ul>
+                        <p class="small">Application: 80-100 grams per acre.</p>
+                        <p class="small">Packing : 500gm, 250gm, 100gm, 50gm.</p>
+                    </div>
+                </div>
+                <div class="card-grid">
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/touch 0.3.png" Product name" onclick="openModal(this.src)" />
+
+                        <h3>TOUCH</h3>
+                        <h4>Fipronil 0.3% GR</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is a granular insecticide that controls soil
+                                and foliar pests through contact and systemic action.</li>
+                            <li>Pest Control :– It is effective against stem borer, root
+                                borer, termites, brown planthopper, and leaf folder.</li>
+                            <li>Suitable Crops :– It is mainly used in paddy, sugarcane,
+                                and wheat crops.</li>
+                        </ul>
+                        <p class="small">Application: 20 Kg Per Acre.</p>
+                        <p class="small"> Packing : 5 Kg, 1Kg.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/cover.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>COVER</h3>
+                        <h4>Fipronil 5% SC</h4>
+                        <ul class="bullets">
+                            <li>Usage :– It is a liquid insecticide that is sprayed on
+                                leaves. It controls both sucking and chewing pests.</li>
+                            <li>Pest Control :– It is effective against thrips, aphids,
+                                fruit borer, and bollworm.</li>
+                            <li>Suitable Crops :– It is used for pest control in several
+                                crops such as rice, wheat, and vegetables.</li>
+                        </ul>
+                        <p class="small">Application: 250-300ml Per Acre.</p>
+                        <p class="small"> Packing : 1Ltr, 500ml, 250ml.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/imd 48.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>IMD-48</h3>
+                        <h4>Imidacloprid 48% FS</h4>
+                        <ul class="bullets">
+                            <li> Usage :– This is a systemic insecticide for seed
+                                treatment that protects the plant from pests for the
+                                first 30–40 days.</li>
+                            <li>Pest Control :– For the control of sucking pests such as
+                                aphids, thrips, whiteflies, and plant hoppers.</li>
+                            <li> Suitable Crops :– Used for treating the seeds of
+                                various crops before sowing.</li>
+                        </ul>
+                        <p class="small">Application: 1-1.2 ml Per Liter Of Water.</p>
+                        <p class="small">Packing : 1 Ltr, 500ml, 250ml, 100ml.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/predictor.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>PREDICTOR</h3>
+                        <h4>Imidaclopride 17.8% SL</h4>
+                        <ul class="bullets">
+                            <li>Usage :- It is a systemic insecticide that attacks the
+                                nervous system of insects and eliminates them.</li>
+                            <li>Pest Control :- It is used for the control of sap-sucking
+                                pests such as aphids, jassids, thrips, whiteflies, and
+                                termites.</li>
+                            <li>Suitable Crops :- It is used in cotton, rice, wheat,
+                                soybean, chili, tomato, potato, fruits, and vegetables.</li>
+                        </ul>
+                        <p class="small">Application: 0.75 to 1 ml./ Suitable For Foliar.</p>
+                        <p class="small">Packing :1Ltr, 500ml, 250ml, 100ml.</p>
+                    </div>
+                </div>
+                <div class="card-grid">
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/punch.png" Product name" onclick="openModal(this.src)" />
+
+                        <h3>PUNCH</h3>
+                        <h4>Imidaclopride 30.5%SC</h4>
+                        <ul class="bullets">
+                            <li>Usage :– It is a systemic insecticide that disrupts the
+                                nervous system of insects and causes paralysis.</li>
+                            <li>Pest Control :– It is effective against sucking pests
+                                such as aphids, jassids, thrips, and brown planthopper.</li>
+                            <li>Suitable Crops :– It is used in crops like cotton, rice
+                                (paddy), sugarcane, mango, groundnut, chili, and
+                                various vegetables..</li>
+                        </ul>
+                        <p class="small">Application: 24-30ml. Per Acre.</p>
+                        <p class="small"> Packing : 1Ltr, 500ml, 250ml, 100ml.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/hugo.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>HUGO</h3>
+                        <h4>Imidaclopride 40% + Fipronil 40%</h4>
+                        <ul class="bullets">
+                            <li>Usage :– It is a powerful mixture of two insecticides
+                                that is sprayed on the leaves.</li>
+                            <li>Disease Control :– It is effective in controlling white
+                                grub and other sucking pests (such as aphids and
+                                thrips).</li>
+                            <li> Suitable Crops :– It is used in sugarcane, groundnut,
+                                cotton, paddy, vegetables, mango, and grapes.</li>
+                        </ul>
+                        <p class="small">Application: 200-250 gm Per Acre.</p>
+                        <p class="small"> Packing : 100gm, 40gm.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/defender.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>DEFENDER</h3>
+                        <h4>Imidaclopride 70% WG</h4>
+                        <ul class="bullets">
+                            <li>Usage :– It is a systemic insecticide that kills insects by
+                                disrupting their nervous system and provides long-lasting
+                                protection..</li>
+                            <li>Pest Control :– Effectively controls sap-sucking pests such
+                                as jassids, aphids, thrips, brown plant hopper, and whitefly.</li>
+                            <li>Suitable Crops :– It is used on crops like cotton, okra,
+                                cucumber, rice, and tomato</li>
+                        </ul>
+                        <p class="small">Application: 2-3 gm per 15 Liter of Water/ 30-50gm Per 1 Acre.</p>
+                        <p class="small">Packing : 500 gm, 300gm, 150gm, 75gm, 30gm.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/myth.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>MYTH</h3>
+                        <h4>Lambdacyhalalothrin 4.9% SC</h4>
+                        <ul class="bullets">
+                            <li>Usage :– It is a broad-spectrum insecticide that destroys the
+                                nervous system of pests either on contact or when ingested.</li>
+                            <li>Pest Control :– It is effective against various chewing and
+                                sucking insects such as aphids, thrips, and whiteflies.</li>
+                            <li>Suitable Crops :– It is used for pest control in various crops
+                                including cotton, rice, and maize.</li>
+                        </ul>
+                        <p class="small">Application: 1.5-2.00ml./ Liter Of Water.</p>
+                        <p class="small">Packing : 1Ltr, 500ml, 250ml.</p>
+                    </div>
+                </div>
+                <div class="card-grid">
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/force.png" Product name" onclick="openModal(this.src)" />
+
+                        <h3>FORCE</h3>
+                        <h4>Lambdacyhalalothrin 5% EC</h4>
+                        <ul class="bullets">
+                            <li>Usage :– It works through contact and stomach action.
+                                It kills insects immediately and provides long-lasting
+                                control.</li>
+                            <li>Pest Control :– It effectively controls both sucking
+                                pests and caterpillars with a single dose.</li>
+                            <li>Suitable Crops :– It is a broad-spectrum insecticide
+                                that can be used on a wide variety of crops.</li>
+                        </ul>
+                        <p class="small">Application: 20 ml per Pump.</p>
+                        <p class="small"> Packing : 1Ltr, 500ml, 250 ml.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/arena.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>ARENA</h3>
+                        <h4>Monocrotophos 36% SL</h4>
+                        <ul class="bullets">
+                            <li>Usage :– It is a systemic and contact insecticide that
+                                eliminates pests by disrupting their nervous system.</li>
+                            <li>Pest Control :– It is effective against many pests such
+                                as stem borer, leaf folder, aphids, thrips, and
+                                whiteflies.</li>
+                            <li>Suitable Crops :– It is useful for crops like cotton, rice,
+                                fruits, vegetables, cereals, and pulses.</li>
+                        </ul>
+                        <p class="small">Application: 250-500ml / Acre.</p>
+                        <p class="small"> Packing : 1 ltr, 500ml, 250ml, 100ml.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/tadka super.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>TADKA SUPER</h3>
+                        <h4>Profenophos 40% + Cypermethrin 4% EC</h4>
+                        <ul class="bullets">
+                            <li>Usage :– It is a contact and stomach-action insecticide that
+                                affects the nervous system of insects.</li>
+                            <li>Pest Control :– It provides effective control against sucking
+                                and leaf-eating pests such as bollworms, aphids, and
+                                whiteflies.</li>
+                            <li>Suitable Crops :– It is mainly used in cotton and other crops
+                                for protection against bollworms and sucking pests.</li>
+                        </ul>
+                        <p class="small">Application: 30-35ml.Per 15 Ltr Of Water.</p>
+                        <p class="small">Packing : 5 Ltr, 1 Ltr, 500ml.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/tadka 50.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>TADKA 50</h3>
+                        <h4> Prophenophos 50%EC</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is an insecticide that works on contact as
+                                well as when ingested by insects.</li>
+                            <li>Pest Control :– It controls sucking pests and
+                                caterpillars such as leaf folder, jassid, thrips, and fruit
+                                borer.</li>
+                            <li>Suitable Crops :– It is mainly used in cotton and
+                                soybean, but it is suitable for all crops.</li>
+                        </ul>
+                        <p class="small">Application: 2-2.5ml./Liter Of Water.</p>
+                        <p class="small">Packing : 1 Ltr, 500ml, 250ml.</p>
+                    </div>
+                </div>
+                <div class="card-grid">
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/protector.png" Product name" onclick="openModal(this.src)" />
+
+                        <h3>PROTECTOR</h3>
+                        <h4>Pymetrozine 50% WG</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is a systemic insecticide that prevents
+                                insects from feeding, causing them to die of starvation./li>
+                            <li> Disease Control :– It is very effective in controlling
+                                pests such as Brown Plant Hopper (BPH) and Green Leaf
+                                Hopper.</li>
+                            <li>Suitable Crops :– It is mainly used in rice (paddy) and
+                                mango crops.</li>
+                        </ul>
+                        <p class="small">Application: 120 gm / Per Acre.</p>
+                        <p class="small"> Packing : 1kg, 500gm, 250gm, 120gm.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/queen.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>QUEEN</h3>
+                        <h4>Quinolphos 25% EC</h4>
+                        <ul class="bullets">
+                            <li>Usage :– It is an insecticide that controls chewing and
+                                sucking pests through contact and stomach action.</li>
+                            <li>Pest Control :– It is used against bollworms, stem
+                                borers, leaf folders, and leaf hoppers.</li>
+                            <li>Suitable Crops :– It is suitable for a variety of crops
+                                such as cotton, rice, tomato, soybean, and chili.</li>
+                        </ul>
+                        <p class="small">Application: 1-2 ml per liter of water.</p>
+                        <p class="small"> Packing : 1 ltr, 500ml.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/captain.png" alt="Product name"
+                            onclick="openModal(this.src)" />
+
+                        <h3>CAPTAIN</h3>
+                        <h4>Thiamethoxam 12.6% + Lambda 9.5% ZC</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is a systemic and contact-action
+                                insecticide that kills insects by disrupting their nervous
+                                system.</li>
+                            <li>Pest Control :– It controls thrips, aphids, whiteflies, and
+                                leaf-eating caterpillars.</li>
+                            <li>Suitable Crops :– This insecticide is useful for both
+                                agricultural crops and home gardens.</li>
+                        </ul>
+                        <p class="small">Application: 80 ml. / 200 Liter Of Water.</p>
+                        <p class="small">Packing : 1 Ltr, 500ml, 250ml, 100ml.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/insecticides/alert.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>ALERT</h3>
+                        <h4>Thiamethoxam 25% WG</h4>
+                        <ul class="bullets">
+                            <li>Usage :– It is a systemic insecticide that spreads inside
+                                the plant and controls sucking pests.</li>
+                            <li>Pest Control :– It controls jassids, aphids, thrips,
+                                whitefly, stem borer, and leafhoppers.</li>
+                            <li>Suitable Crops :– It is used in crops like paddy, cotton,
+                                okra, mango, wheat, potato, and tomato.</li>
+                        </ul>
+                        <p class="small">Application: 5 to 10 gm per 15 Ltr Of Water.</p>
+                        <p class="small">Packing : 1kg, 500gm , 250gm, 120gm.</p>
+                    </div>
+                </div>
+        </div>
+        <div class="card-grid">
+            <div class="card product-card">
+                <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                    src="assests/img/insecticides/rambo 30.png" Product name" onclick="openModal(this.src)" />
+
+                <h3>RAMBO-30</h3>
+                <h4>Thiamethoxam 30% FS</h4>
+                <ul class="bullets">
+                    <li> Usage :– This is a seed treatment systemic insecticide
+                        that protects the crop from insects right from
+                        germination.</li>
+                    <li>Pest Control :– Aphids, jassids, thrips, whitefly, soil
+                        borne insects, etc.</li>
+                    <li>Suitable Crops :– Paddy (rice), wheat, maize, soybean,
+                        pulses, vegetables, etc.</li>
+                </ul>
+                <p class="small">Application: 1 Ltr./Acre.</p>
+                <p class="small"> Packing : 1 ltr, 500ml, 250ml, 100ml.</p>
+            </div>
+
+            <!-- Modal -->
+            <div id="imgModal" class="modal" onclick="closeModal(event)">
+                <span class="close">&times;</span>
+                <img class="modal-content" id="modalImage" />
+            </div>
+
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-bottom">
+            <p>© <span id="year"></span> Agridoc Industries. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="assests/js/main.js"></script>
+    <script>
+        let scale = 1;
+
+        function openModal(src) {
+            const modal = document.getElementById('imgModal');
+            const img = document.getElementById('modalImage');
+            scale = 1;
+            img.src = src;
+            img.style.transform = `scale(${scale})`;
+            modal.style.display = 'block';
+        }
+
+        function closeModal(event) {
+            // Only close if clicked outside image
+            if (event.target.id === 'imgModal' || event.target.classList.contains('close')) {
+                document.getElementById('imgModal').style.display = 'none';
+            }
+        }
+
+        // Zoom with mouse scroll
+        document.getElementById('modalImage').addEventListener('wheel', function (e) {
+            e.preventDefault();
+            const zoomSpeed = 0.1;
+            if (e.deltaY < 0) {
+                scale += zoomSpeed;
+            } else {
+                scale = Math.max(1, scale - zoomSpeed);
+            }
+            this.style.transform = `scale(${scale})`;
+        });
+
+        // Reset zoom on modal close
+        document.getElementById('imgModal').addEventListener('click', function () {
+            scale = 1;
+            document.getElementById('modalImage').style.transform = `scale(${scale})`;
+        });
+    </script>
+
+
+</body>
+
+</html>

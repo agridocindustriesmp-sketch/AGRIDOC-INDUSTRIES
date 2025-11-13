@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Products — Agridoc Industries</title>
+    <meta name="description"
+        content="Explore crop protection and growth products: pesticides, fungicides, insecticides, weedicides, herbicides, PGRs." />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assests/css/styles.css" />
+    <style>
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 999;
+            padding-top: 60px;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: rgba(0, 0, 0, 0.9);
+            text-align: center;
+            cursor: zoom-out;
+        }
+
+        .modal-content {
+            max-width: 90%;
+            max-height: 80%;
+            transition: transform 0.3s ease;
+            border-radius: 10px;
+            transform-origin: center center;
+            will-change: transform;
+        }
+
+        .close {
+            position: absolute;
+            top: 20px;
+            right: 35px;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 1000;
+        }
+
+        .close:hover {
+            color: #ccc;
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="/">
+                <img style="height: 80px;width: 320px;" src="assests/img/AGRIDOC LOGO/5.png"
+                    alt="Agridoc Industries Logo" class="logo" />
+
+            </a>
+            <nav class="nav">
+                <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+                <ul class="nav-list">
+                    <li><a class="active" href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="solutions.html">Solutions</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="section">
+        <div class="container">
+            <h1>Products</h1>
+
+            <aside class="filters">
+                <a href="Pesticides.html" class="chip">Pesticides/insecticides</a>
+                <a href="Fungicides.html" class="chip">Fungicides</a>
+
+
+                <a href="HerbicidesWeedicides.html" class="chip">Herbicides/weedicides</a>
+                <a href="PGR.html" class="chip">PGR</a>
+            </aside>
+
+            <!-- Category Sections -->
+            <section class="category">
+                <h2>PGR</h2>
+                <div class="card-grid">
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/PGR/grovita plus.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3> GROVITA PLUS</h3>
+                        <h4> Multi Micronutrients & Organic Carbon</h4>
+                        <ul class="bullets">
+                            <li> Usage :– Provides essential micronutrients (Zinc, Iron, etc.)
+                                to plants and adds organic matter to the soil. It improves
+                                soil structure and enhances the availability of nutrients.</li>
+                            <li> Disease Control :– Helps in preventing nutrient deficiencies,
+                                yellowing, weak growth, and poor soil health.</li>
+                            <li>Suitable Crops :– Useful for all types of cereals, pulses,
+                                vegetables, and horticultural crops.</li>
+                        </ul>
+                        <p class="small">Application: 20-25 ML per Pump.</p>
+                        <p class="small"> Packing : 1 ltr, 500ml, 250ml, 100ml.</p>
+                    </div>
+
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/PGR/supuer gold.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>SUPER GOLD X</h3>
+                        <h4>Amino+Fulvic+Seaweed+Root Extractur</h4>
+                        <ul class="bullets">
+                            <li> Usage :– This is an organic plant booster. It promotes root
+                                development, enhances nutrient absorption, and increases
+                                the plant’s ability to withstand stress (drought, heat). It also
+                                accelerates the plant’s metabolic activity.</li>
+                            <li> Disease Control :– Helps in managing weak roots, slow
+                                growth, flower and fruit drop, and abiotic stress.</li>
+                            <li> Suitable Crops :– Suitable for all fruit, vegetable, flower, and
+                                cereal crops.</li>
+                        </ul>
+                        <p class="small">Application: 10 gm Per 1 Ltr.</p>
+                        <p class="small"> Packing : 1 Kg, 25 Kg.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/PGR/ultra agent.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>ULTRA AGENT X</h3>
+                        <h4>Silicon Spreader</h4>
+                        <ul class="bullets">
+                            <li> Usage :– This is an adjuvant that helps the solution of
+                                pesticides, fungicides, or fertilizers to spread evenly and
+                                stick on the leaves. It enhances the effectiveness of the
+                                medicine.</li>
+                            <li> Disease control :– Prevents the problem of improper
+                                spreading of medicine on leaves or it being washed away by
+                                rain.</li>
+                            <li>Suitable crops :– Can be used with any spray on all crops.</li>
+                        </ul>
+                        <p class="small">Application:1ml per litre</p>
+                        <p class="small">Packing: 1 litre, 500ml, 250ml, 100ml </p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/PGR/m raja.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>M RAJA</h3>
+                        <h4>Mycorriza</h4>
+                        <ul class="bullets">
+                            <li>Use :– This is a beneficial fungus that forms a symbiotic
+                                relationship with roots. It expands the root network and
+                                increases the absorption of water and nutrients (especially
+                                phosphorus).</li>
+                            <li>Disease Control :– Helps in managing nutrient deficiency,
+                                drought stress, and to some extent, root diseases.</li>
+                            <li> Suitable Crops :– Useful for almost all agricultural and
+                                horticultural crops (except mustard and cruciferous crops).</li>
+                        </ul>
+                        <p class="small">Application: 4 Kg Per Acre.</p>
+                        <p class="small">Packing : 1 Kg, 25 Kg</p>
+                    </div>
+                </div>
+
+                <div class="card-grid">
+
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/PGR/doctor zyme.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>DOCTOR ZYME</h3>
+                        <h4>Zyme</h4>
+                        <ul class="bullets">
+                            <li>Usage :– This is an organic product made from seaweed
+                                extract. It enhances enzymatic activity in plants, improves
+                                chlorophyll formation, and promotes better flowering and
+                                fruiting.</li>
+                            <li> Disease control :– Helps in managing slow growth, poor
+                                flowering and fruit set, and plant weakness.</li>
+                            <li>Suitable crops :– Useful for all types of vegetables, fruits,
+                                flowers, and other crops.</li>
+                        </ul>
+                        <p class="small">Application: 5/10 Kg Per Acre.</p>
+                        <p class="small">Packing : 1 Kg, 25 Kg.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/PGR/black gold.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>BLACK GOLD 98</h3>
+                        <h4>Humic 98%</h4>
+                        <ul class="bullets">
+                            <li> Usage :– This is an organic substance that improves soil
+                                structure. It makes the soil friable, increases water-holding
+                                capacity, and enhances the activity of beneficial
+                                microorganisms.</li>
+                            <li> Disease Control :– Useful in managing hard soils, low fertility,
+                                and improper nutrient availability.</li>
+                            <li>Suitable Crops :– Used for land improvement in all types of
+                                crops and horticulture.</li>
+                        </ul>
+                        <p class="small">Application: 1-2 kg per acre with 200 liters of water.</p>
+                        <p class="small"> Packing : 1 kg , 500gm.</p>
+                    </div>
+                      <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/PGR/kishan zink.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>KISAN ZINK</h3>
+                        <h4> Zinc 33+15 (Zinc Sulphate)</h4>
+                        <ul class="bullets">
+                            <li> Usage :– It fulfills the deficiency of zinc and sulfur. Zinc is
+                                essential for enzyme and hormone formation in plants, which
+                                helps in proper leaf size and growth.</li>
+                            <li> Disease Control :– Prevents zinc deficiency diseases such as
+                                "Khaira" in rice, stunted leaf growth, and dwarfing of plants.</li>
+                            <li>Suitable Crops :– Very important for crops like paddy, wheat,
+                                maize, cotton, potato, and various vegetables.</li>
+                        </ul>
+                        <p class="small">Application: 5 gm Per liter of Water.</p>
+                        <p class="small"> Packing : 1 Kg, 25 Kg.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/PGR/19_19_19.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3> MARUTI</h3>
+                        <h4>NPK 19:19:19</h4>
+                        <ul class="bullets">
+                            <li>Usage - This is a balanced, water‑soluble fertilizer. It provides equal amounts of
+                                nitrogen, phosphorus, and potassium, thereby promoting vegetative growth of the plant.
+                            </li>
+                            <li>Disease Control - It prevents stunted growth and deficiency of balanced nutrition in the
+                                early stages of the crop.</li>
+                            <li>Suitable Crops - Almost all crops such as fruits, vegetables, and grains are suitable
+                                for its use during the early growth stage.</li>
+                        </ul>
+                        <p class="small">Application: 5-10gm Per Acre.</p>
+                        <p class="small"> Packing : 1 Kg, 25 Kg.</p>
+                    </div>                    
+                </div>
+                <div class="card-grid">
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/PGR/00;52;34.png" Product name" onclick="openModal(this.src)" />
+
+                        <h3>MARUTI</h3>
+                        <h4>NPK 00:52:34</h4>
+                        <ul class="bullets">
+                            <li> Usage :– This fertilizer is rich in phosphorus and potassium
+                                but does not contain nitrogen. It promotes flowering and
+                                fruit formation and strengthens the roots.</li>
+                            <li> Disease Control :– Controls problems such as poor flowering,
+                                flower drop, and improper fruit development.</li>
+                            <li>Suitable Crops :– Useful for all crops during the stages from
+                                flowering to fruit setting.</li>
+                        </ul>
+                        <p class="small">Application: 5-10gm Per Acre.</p>
+                        <p class="small"> Packing : 1 Kg, 25 Kg.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/PGR/13;00;45.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>MARUTI</h3>
+                        <h4>NPK 13:00:45</h4>
+                        <ul class="bullets">
+                            <li> Usage :– It contains nitrogen and a high amount of
+                                potassium. It enhances fruit development, size, weight, and
+                                shine. It improves the quality of the yield.</li>
+                            <li> Disease Control :– Controls problems like small-sized fruits,
+                                low weight, dull color, and poor quality.</li>
+                            <li>Suitable Crops :– For all crops during the fruit ripening and
+                                maturity stage, especially fruits and vegetables.</li>
+                        </ul>
+                        <p class="small">Application: 5-10gm Per Acre.</p>
+                        <p class="small"> Packing : 1 Kg, 25 Kg.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/PGR/12;61;00.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>MARUTI</h3>
+                        <h4>NPK 12:61:00</h4>
+                        <ul class="bullets">
+                            <li>Usage :– It contains high phosphorus and ammoniacal
+                                nitrogen. It accelerates root development and helps in
+                                bringing more flowers. It is also a good source of energy.</li>
+                            <li> Disease Control :– Controls weak root development and low
+                                flowering.</li>
+                            <li>Suitable Crops :– For all crops during the early growth stage
+                                and before the flowering stage.</li>
+                        </ul>
+                        <p class="small">Application: 5-10gm Per Acre.</p>
+                        <p class="small">Packing : 1 Kg, 25 Kg.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/PGR/00;00;50.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>MARUTI</h3>
+                        <h4>NPK 00:00:50</h4>
+                        <ul class="bullets">
+                            <li>Usage :– It is a source of potassium and sulfur. It increases
+                                the amount of sugar and starch in grains/fruits, enhances
+                                shine, and improves resistance to diseases and drought.</li>
+                            <li> Disease Control :– Prevents immaturity of grains/fruits, lack
+                                of shine, and weak disease resistance in plants..</li>
+                            <li> Suitable Crops :– Useful for grains, potatoes, fruits, and
+                                vegetables at the maturity stage of the crop..</li>
+                        </ul>
+                        <p class="small">Application: 5-10gm Per Acre.</p>
+                        <p class="small">Packing : 1 Kg, 25 Kg.</p>
+                    </div>
+                    <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/PGR/13;40;13.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>MARUTI</h3>
+                        <h4>NPK 13:40:13</h4>
+                        <ul class="bullets">
+                            <li> Usage :– It contains high phosphorus along with balanced
+                                nitrogen and potassium. It is excellent for vegetative growth,
+                                root development, and the flowering stage.</li>
+                            <li>Disease Control :– Helps in overcoming weak roots, poor
+                                branch development, and problems in flowering.</li>
+                            <li>Suitable Crops :– Suitable for all crops after transplantation
+                                and during the flowering stage..</li>
+                        </ul>
+                        <p class="small">Application: 5-10gm Per Acre.</p>
+                        <p class="small">Packing : 1 Kg, 25 Kg.</p>
+                    </div>
+                     <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/PGR/a-gibb.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>A-GIBB</h3>
+                        <h4>NPK 13:40:13</h4>
+                        <ul class="bullets">
+                            <li>Usage :–Stimulates stem elongation, seed germination, and flowering, Applied as a foliar spray during critical growth stages for best results..</li>
+                            <li>Disease Control :– Not directly used for disease control but improves plant vigor, helping crops resist stress and recover faster.</li>
+                            <li>Suitable Crops :– Suitable for paddy, sugarcane, cotton, groundnut, banana, cabbage, cauliflower, grapes, tomato, wheat, rice, and many vegetables and fruits.</li>
+                        </ul>
+                        <p class="small">Application: 2-3 ML per litre of water / 250ml per acre.</p>
+                        <p class="small">Packing : 1ltr , 500ml, 250ml.</p>
+                    <div>
+                    </div>
+                     </div>
+                        <div class="card product-card">
+                        <img style="height: 240px;width: 240px; cursor: pointer;display: block; margin: 0 auto;"
+                            src="assests/img/PGR/indo flowr.png" alt="Product name" onclick="openModal(this.src)" />
+
+                        <h3>INDO FLOWER</h3>
+                        <h4>flower stimulant</h4>
+                        <ul class="bullets">
+                            <li>Usage :– Applied as foliar spray, they enhance flower formation, increase yields, and improve vegetative growth.</li>
+                            <li>Disease Control :– Improve plant immunity and reduce disease incidence, notably decreasing wilt by up to 60%.</li>
+                            <li>Suitable Crops :– Recommended for all vegetables, fruits, pulses, oilseeds, cotton, and horticultural crops.</li>
+                        </ul>
+                        <p class="small">Application: 330 ml per acre.</p>
+                        <p class="small">Packing : 5 litre, 1 litre, 500ml.</p>
+                        <div>
+                </div>
+            </section>
+
+        </div>
+        <!-- Modal -->
+        <div id="imgModal" class="modal" onclick="closeModal(event)">
+            <span class="close">&times;</span>
+            <img class="modal-content" id="modalImage" />
+        </div>
+
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-bottom">
+            <p>© <span id="year"></span> Agridoc Industries. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="assests/js/main.js"></script>
+    <script>
+        let scale = 1;
+
+        function openModal(src) {
+            const modal = document.getElementById('imgModal');
+            const img = document.getElementById('modalImage');
+            scale = 1;
+            img.src = src;
+            img.style.transform = `scale(${scale})`;
+            modal.style.display = 'block';
+        }
+
+        function closeModal(event) {
+            // Only close if clicked outside image
+            if (event.target.id === 'imgModal' || event.target.classList.contains('close')) {
+                document.getElementById('imgModal').style.display = 'none';
+            }
+        }
+
+        // Zoom with mouse scroll
+        document.getElementById('modalImage').addEventListener('wheel', function (e) {
+            e.preventDefault();
+            const zoomSpeed = 0.1;
+            if (e.deltaY < 0) {
+                scale += zoomSpeed;
+            } else {
+                scale = Math.max(1, scale - zoomSpeed);
+            }
+            this.style.transform = `scale(${scale})`;
+        });
+
+        // Reset zoom on modal close
+        document.getElementById('imgModal').addEventListener('click', function () {
+            scale = 1;
+            document.getElementById('modalImage').style.transform = `scale(${scale})`;
+        });
+    </script>
+
+
+</body>
+
+</html>
